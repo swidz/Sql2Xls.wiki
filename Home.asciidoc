@@ -33,6 +33,6 @@
 
 `sql2xls.exe --input C:\datamigration\sql\ --output C:\datamigration\output\ --provider "Npgsql" --connection "Host=127.0.0.1; Username=user; Password=password; Port=5432; Database=mydatabase;" --loglevel 0 --timeout 1200 --createfolder --overwrite`
 
-## Example (SQL Service)
+## Example (MS SQL Server)
 
 `sql2xls.exe --input C:\datamigration\sql\ --output C:\datamigration\output\ --connection "Server=servername;Database=databasename;Trusted_Connection=True;" --loglevel 0 --timeout 1200 --createfolder --overwrite`
