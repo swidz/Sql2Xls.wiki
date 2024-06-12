@@ -2,7 +2,7 @@
 
   -c, --connection      Required. Connection string
   -e, --engine          (Default: SAX) Excel export provider ["SAX" | "ODC" |
-                        "LEGACY"]
+                        "LEGACY" | "LARGEXLSX"]
   -f, --createfolder    (Default: false) If set, the output folder is created if
                         it does not exist
   -i, --input           Required. Source file path, including filename wildcards
